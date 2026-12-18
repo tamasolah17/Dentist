@@ -167,7 +167,7 @@ window.addEventListener("DOMContentLoaded", function () {
     async function loadClinicGoogleInfo() {
         try {
             const response = await fetch(
-                "https://bot.automationclinics.com/clinic-config?clinic_id=" +
+                "https://dentist-attm.onrender.com" +
                     encodeURIComponent(clinicId),
                 {
                     method: "GET",
@@ -350,7 +350,7 @@ window.addEventListener("DOMContentLoaded", function () {
     async function sendChatRequest(message) {
 
         const res = await fetch(
-            "https://bot.automationclinics.com/chat",
+            "https://dentist-attm.onrender.com",
             {
                 method: "POST",
 
